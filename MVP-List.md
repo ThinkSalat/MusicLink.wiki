@@ -1,5 +1,5 @@
 ### MusicLink
-MusicLink is a music discovery and research app. Simply search for an artist you like and select them from the search results. Once selected, they'll appear with related artists, all represented as connected nodes. Selecting another artist's node will load that artist's related artists. If an artist is related to multiple artists on screen, their node will be connected to each, allowing the user to see the complex relationships between musical artists.
+MusicLink is a music discovery and research app. Simply search for an artist you like and select them from the search results. Once selected, they'll appear with related artists, all represented as connected nodes. Selecting another artist's node will load that artist's related artists. If an artist is related to multiple artists on screen, their node will be connected to each, allowing the user to see the complex relationships between musical artists. When an artist is selected, the left hand modal housing the artist panel will show the artist's bio scraped from spotify's about page. The right hand bottom modal housing the play panel will show their top tracks allowing users to easily listen to the artist's most popular tracks.
 
 #### 1. Search **(1 Day)**
 * Asynchronously Pings Spotify API for search query string after every character typed.
@@ -13,7 +13,7 @@ MusicLink is a music discovery and research app. Simply search for an artist you
 #### 3. ArtistPanel **(1 Day)**
 * Show's artists bio scraped from spotify about page
 * Show's link to artist's spotify page in either web browser link or link to open spotify player
-* Concatenates after certain number of 
+* Concatenates if reaches bottom of page 
 
 #### 4. Artist Links **(1 Day)**
 * when Artist Node is mounted, creates new nodes for each related artist
