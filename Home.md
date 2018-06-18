@@ -4,5 +4,5 @@ MuscLink is a music exploration app. After searching for an artist, the user is 
 
 [MusicLink](#)
 
-* MVP List
-* Wireframes
+* [MVP List](mvp-list)
+* [Wireframes](wireframes)
